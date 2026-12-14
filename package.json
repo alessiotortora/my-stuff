@@ -18,17 +18,16 @@
     "@types/react-dom": "^19.2.5"
   },
   "dependencies": {
-    "@varlock/cloudflare-integration": "^0.1.1",
-    "date-fns": "^4.1.0",
-    "varlock": "^0.9.1"
+    "date-fns": "^4.1.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
-    "@varlock/bitwarden-plugin": "^0.0.6",
+    "@varlock/cloudflare-integration": "^1.6.5",
     "lefthook": "^2.2.2",
     "turbo": "^2.9.18",
     "typescript": "6.0.3",
-    "ultracite": "7.12.4"
+    "ultracite": "7.12.4",
+    "varlock": "^1.26.0"
   },
   "packageManager": "bun@1.4.5",
   "engines": {

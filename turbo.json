@@ -1,12 +1,12 @@
 {
   "$schema": "https://turborepo.com/schema.json",
   "ui": "tui",
+  "globalPassThroughEnv": ["CI", "GITHUB_ACTIONS", "WORKERS_CI", "SPOTIFY_*"],
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "inputs": ["$TURBO_DEFAULT$", ".env*"],
-      "outputs": [".next/**", "!.next/cache/**", "dist/**", ".output/**"],
-      "passThroughEnv": ["BITWARDEN_ACCESS_TOKEN"]
+      "inputs": ["$TURBO_DEFAULT$", ".env*", "$TURBO_ROOT$/.env.schema"],
+      "outputs": [".next/**", "!.next/cache/**", "dist/**", ".output/**"]
     },
     "check-types": {
       "dependsOn": ["^check-types"]
