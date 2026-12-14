@@ -47,7 +47,7 @@ const getAccessToken = async (): Promise<TokenResult> => {
     const errorData = await res.json();
     if (errorData.error === "invalid_grant") {
       console.error(
-        "Spotify refresh token expired/revoked (they expire 6 months after authorization). Re-authorize via src/app/utils/get-refresh-token.mjs, then update SPOTIFY_REFRESH_TOKEN in .env.local and Bitwarden."
+        "Spotify refresh token expired/revoked (they expire 6 months after authorization). Re-authorize as described in docs/secrets.md."
       );
       return { error: "reauth" };
     }
@@ -56,9 +56,11 @@ const getAccessToken = async (): Promise<TokenResult> => {
   }
 
   const data = await res.json();
-  if (data.refresh_token) {
+  // Never log the token itself: Worker logs are persisted. If the stored token
+  // later fails with invalid_grant, re-authorize (docs/secrets.md).
+  if (data.refresh_token && data.refresh_token !== refreshToken) {
     console.warn(
-      `Spotify rotated the refresh token. Persist the new value as SPOTIFY_REFRESH_TOKEN in .env.local and Bitwarden: ${data.refresh_token}`
+      "Spotify returned a new refresh token; the stored one was not replaced."
     );
   }
   return { accessToken: data.access_token };

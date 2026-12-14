@@ -20,14 +20,14 @@
     "@tanstack/react-router": "latest",
     "@tanstack/react-start": "latest",
     "@types/mdx": "^2.0.14",
-    "@varlock/bitwarden-plugin": "^0.0.6",
-    "@varlock/cloudflare-integration": "^0.1.1",
+    "@varlock/bitwarden-plugin": "^2.0.4",
+    "@varlock/cloudflare-integration": "^1.6.5",
     "motion": "^12.38.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-use-measure": "^2.1.7",
     "tailwindcss": "^4.2.4",
-    "varlock": "^0.9.1"
+    "varlock": "^1.26.0"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.70.2",

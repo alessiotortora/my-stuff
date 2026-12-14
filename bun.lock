@@ -5,13 +5,10 @@
     "": {
       "name": "my-stuff",
       "dependencies": {
-        "@varlock/cloudflare-integration": "^0.1.1",
         "date-fns": "^4.1.0",
-        "varlock": "^0.9.1",
       },
       "devDependencies": {
         "@biomejs/biome": "2.5.15",
-        "@varlock/bitwarden-plugin": "^0.0.6",
         "lefthook": "^2.2.2",
         "turbo": "^2.9.18",
         "typescript": "6.0.3",
@@ -28,12 +25,11 @@
         "@tailwindcss/vite": "^4.2.4",
         "@tanstack/react-router": "latest",
         "@tanstack/react-start": "latest",
-        "@varlock/bitwarden-plugin": "^0.0.6",
-        "@varlock/cloudflare-integration": "^0.1.1",
+        "@varlock/cloudflare-integration": "^1.6.5",
         "react": "^19.2.8",
         "react-dom": "^19.2.8",
         "tailwindcss": "^4.2.4",
-        "varlock": "^0.9.1",
+        "varlock": "^1.26.0",
       },
       "devDependencies": {
         "@cloudflare/vite-plugin": "^1.70.2",
@@ -56,14 +52,13 @@
         "@tailwindcss/vite": "^4.2.4",
         "@tanstack/react-router": "latest",
         "@tanstack/react-start": "latest",
-        "@varlock/bitwarden-plugin": "^0.0.6",
-        "@varlock/cloudflare-integration": "^0.1.1",
+        "@varlock/cloudflare-integration": "^1.6.5",
         "lenis": "^1.3.27",
         "motion": "^12.38.0",
         "react": "^19.2.8",
         "react-dom": "^19.2.8",
         "tailwindcss": "^4.2.4",
-        "varlock": "^0.9.1",
+        "varlock": "^1.26.0",
       },
       "devDependencies": {
         "@cloudflare/vite-plugin": "^1.70.2",
@@ -94,14 +89,14 @@
         "@tanstack/react-router": "latest",
         "@tanstack/react-start": "latest",
         "@types/mdx": "^2.0.14",
-        "@varlock/bitwarden-plugin": "^0.0.6",
-        "@varlock/cloudflare-integration": "^0.1.1",
+        "@varlock/bitwarden-plugin": "^2.0.4",
+        "@varlock/cloudflare-integration": "^1.6.5",
         "motion": "^12.38.0",
         "react": "^19.2.8",
         "react-dom": "^19.2.8",
         "react-use-measure": "^2.1.7",
         "tailwindcss": "^4.2.4",
-        "varlock": "^0.9.1",
+        "varlock": "^1.26.0",
       },
       "devDependencies": {
         "@cloudflare/vite-plugin": "^1.70.2",
@@ -696,9 +691,17 @@
 
     "@ungap/structured-clone": ["@ungap/structured-clone@1.3.0", "", {}, "sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g=="],
 
-    "@varlock/bitwarden-plugin": ["@varlock/bitwarden-plugin@0.0.6", "", { "peerDependencies": { "varlock": "^0.7.0" } }, "sha512-38eibxn/2AXlPjk/6b/SLQrtpdaqfEHIvzNcY36a1Hw0hokXReRCnpGeuV95BsR2b3JJIqtIbGZ/2uwFkCHVtw=="],
+    "@varlock/bitwarden-plugin": ["@varlock/bitwarden-plugin@2.0.4", "", { "peerDependencies": { "varlock": "^1.26.0" } }, "sha512-+AqL0oZRjMCwzWX/dosqaiZ8jRns5t5Qzzc+enoesvXZ9ajHVdk5aU98dGZSIXYlGfoqTNILG+DRNgdWczhc4w=="],
 
-    "@varlock/cloudflare-integration": ["@varlock/cloudflare-integration@0.1.1", "", { "peerDependencies": { "@cloudflare/vite-plugin": ">=1", "varlock": "^0.9.1", "vite": ">=5", "wrangler": ">=3" }, "optionalPeers": ["@cloudflare/vite-plugin", "vite", "wrangler"], "bin": { "varlock-wrangler": "bin/varlock-wrangler.js" } }, "sha512-L0XeeRIcYvcD7bXZKEynn7mM/CLB9jrVlp45Jz+melM/IMNF3Wm4tAfIogEDpIMyKfTti+bFo8fg0UyfosIHyw=="],
+    "@varlock/cloudflare-integration": ["@varlock/cloudflare-integration@1.6.5", "", { "peerDependencies": { "@cloudflare/vite-plugin": ">=1", "varlock": "^1.26.0", "vite": ">=5", "wrangler": ">=3" }, "optionalPeers": ["@cloudflare/vite-plugin", "vite", "wrangler"], "bin": { "varlock-wrangler": "bin/varlock-wrangler.js" } }, "sha512-4XBgFJLRiWRnXrjzjLD3j1lRHCxedmxPUPuqeb17C6ZmMnHXFbS/oRwxh9Gmxh9393KC8vzWuzipNWmJWVyEpw=="],
+
+    "@varlock/native-helper-darwin": ["@varlock/native-helper-darwin@1.24.1", "", { "os": "darwin" }, "sha512-0Xuil7/3Zbv8ZoC0QsUIbQY0oO5LqBggAqq+6ElC9rzQT0yevpTCxhoQYkCRiFlOvaWBegu99wBYTOc4kyDf+Q=="],
+
+    "@varlock/native-helper-linux-arm64": ["@varlock/native-helper-linux-arm64@1.24.0", "", { "os": "linux", "cpu": "arm64" }, "sha512-o2cMTiRtFNMNijxQxb8I7L6aQnEOTxB4QKYIZKAqbjoUCAFhStCwl1n2hj1J/rvCegSSaJT040T7r4culNZEqg=="],
+
+    "@varlock/native-helper-linux-x64": ["@varlock/native-helper-linux-x64@1.24.0", "", { "os": "linux", "cpu": "x64" }, "sha512-gToIgVYiYBf5rEdgM2nUV+r/5pPdQWZu6/GW4uZQqYQ0ApRL3ZTPXF2D9FWnDXDhI5CyXnckxokzP5azcSRDBA=="],
+
+    "@varlock/native-helper-win32-x64": ["@varlock/native-helper-win32-x64@1.24.0", "", { "os": [ "linux", "win32", ] }, "sha512-qudkH54KfX8dBmsQyAlC8BYlPwrxF0Drg6q4MHHVC7l7taTClYNqf6M6xRdIoNynyPDKTTPNjpOvoHwvRanEpg=="],
 
     "@vitejs/plugin-react": ["@vitejs/plugin-react@6.3.0", "", { "dependencies": { "@rolldown/pluginutils": "^1.0.1" }, "peerDependencies": { "@rolldown/plugin-babel": "^0.1.7 || ^0.2.0 || ^0.3.0", "babel-plugin-react-compiler": "^1.0.0", "oxc-transform-react": ">=0.152.0 <0.157.0", "vite": "^8.0.0" }, "optionalPeers": ["@rolldown/plugin-babel", "babel-plugin-react-compiler", "oxc-transform-react"] }, "sha512-H9E955aVvD2F4zNHCw4eIZbIfF6xKldlh7MNu+hSU7xwQzh65lI/N+CJWqmfhi0PEjDXIt/H7T7J/4wU63KJiw=="],
 
@@ -1362,7 +1365,7 @@
 
     "use-sync-external-store": ["use-sync-external-store@1.6.0", "", { "peerDependencies": { "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-Pp6GSwGP/NrPIrxVFAIkOQeyw8lFenOHijQWkUTrDvrF4ALqylP2C/KCkeS9dpUM3KvYRQhna5vt7IL95+ZQ9w=="],
 
-    "varlock": ["varlock@0.9.1", "", { "bin": { "varlock": "bin/cli.js" } }, "sha512-AMF41b5Pqo7rOOBK5mXuR+Jv++R/jeq9T9KdWCiYXD4ARZKH6MWbe0N/2JKpSPPDpiCWD2tlRLDPfh/gHAavkg=="],
+    "varlock": ["varlock@1.26.0", "", { "optionalDependencies": { "@varlock/native-helper-darwin": "1.24.1", "@varlock/native-helper-linux-arm64": "1.24.0", "@varlock/native-helper-linux-x64": "1.24.0", "@varlock/native-helper-win32-x64": "1.24.0" }, "bin": { "varlock": "bin/cli.js" } }, "sha512-7psnqkd8jA/t86LVwEkd6NJcO8XZbpValZwqC5NdM1Ue8q1z9UCHvPPFnq+OZN+5QqyVwsOFuhkTyAHB5EY/vQ=="],
 
     "vfile": ["vfile@6.0.3", "", { "dependencies": { "@types/unist": "^3.0.0", "vfile-message": "^4.0.0" } }, "sha512-KzIbH/9tXat2u30jf+smMwFCsno4wHVdNmzFyL+T/L3UGqqk6JKfVqOFOZEpZSHADH1k40ab6NUIXZq422ov3Q=="],
 
