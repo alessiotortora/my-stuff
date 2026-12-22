@@ -65,7 +65,7 @@
       "devDependencies": {
         "@cloudflare/vite-plugin": "^1.70.2",
         "@content-collections/core": "^0.15.2",
-        "@content-collections/vite": "^0.3.0",
+        "@content-collections/vite": "^0.3.2",
         "@repo/typescript-config": "*",
         "@types/react": "^19.2.18",
         "@types/react-dom": "^19.2.5",
@@ -227,9 +227,9 @@
 
     "@content-collections/core": ["@content-collections/core@0.15.2", "", { "dependencies": { "@standard-schema/spec": "^1.0.0", "camelcase": "^8.0.0", "chokidar": "^5.0.0", "esbuild": "^0.25.11", "gray-matter": "^4.0.3", "p-limit": "^6.1.0", "picomatch": "^4.0.4", "pluralize": "^8.0.0", "serialize-javascript": "^7.0.5", "tinyglobby": "^0.2.5", "yaml": "^2.8.3" }, "peerDependencies": { "typescript": "^5.0.2 || ^6.0.0 || ^7.0.0" } }, "sha512-Oaz3J3lw/8NXxmV/YSsTl8tTmxscTiotNp1wUNDHvRqW0MtNU8a0h843XYCFWSrlW5q6dcVoM0rGb2UF8kX5Ig=="],
 
-    "@content-collections/integrations": ["@content-collections/integrations@0.5.0", "", { "peerDependencies": { "@content-collections/core": "0.x" } }, "sha512-1en7r518sct0Y8CQ5IsuuBN4uAmtNLaWuxmseW43OxeXyj43Uu2aPBfbopjL4b5xH8WZBdDrrPmikgOl42U46A=="],
+    "@content-collections/integrations": ["@content-collections/integrations@0.6.0", "", { "peerDependencies": { "@content-collections/core": "0.x" } }, "sha512-G9es7vz4ZPTzamuuUF0RzdWP1WsBRpKMbQyKcjfk/XJudtXwWQCwRXtgpxRFFzW+Z3QhuFjIT4f8k/JdAr0DGQ=="],
 
-    "@content-collections/vite": ["@content-collections/vite@0.3.0", "", { "dependencies": { "@content-collections/integrations": "0.5.0" }, "peerDependencies": { "@content-collections/core": "^0.x", "vite": "^6 || ^7 || ^8" } }, "sha512-1YDIQNXRKfU4diHQswX8xxhBk+0cJTfC54RRQMNMGOWPnkREVcCySt8ZbPZ9/osx3ACT0+kiWvHRzOKMKPubYA=="],
+    "@content-collections/vite": ["@content-collections/vite@0.3.2", "", { "dependencies": { "@content-collections/integrations": "0.6.0" }, "peerDependencies": { "@content-collections/core": "^0.x", "vite": "^6 || ^7 || ^8" } }, "sha512-jqbw46JeulIfOHAfMiAXMY/zy06DWdwiIdbBVjNrHQTNdXrba+j+zAZLlLxOiGCVCXMUcsmlNlWqZNtS8oJUlw=="],
 
     "@cspotcode/source-map-support": ["@cspotcode/source-map-support@0.8.1", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.9" } }, "sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw=="],
 
